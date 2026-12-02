@@ -1,0 +1,15 @@
+pandas>=2.2
+numpy
+pyarrow
+scipy
+scikit-learn
+matplotlib
+seaborn
+plotly>=5.20
+streamlit>=1.50
+networkx>=3.2
+mlxtend>=0.23
+prefixspan
+wordcloud
+squarify
+openpyxl

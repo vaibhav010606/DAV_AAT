@@ -1,0 +1,6 @@
+# Raw download and the SQLite warehouse are large and can be rebuilt
+data/raw/
+data/online_retail_II.parquet
+data/warehouse.db
+__pycache__/
+.ipynb_checkpoints/

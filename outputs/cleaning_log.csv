@@ -1,0 +1,8 @@
+Step,Rows left,Removed,% of raw kept
+Raw data,1067371,0,100.0
+Remove exact duplicates,1033036,34335,96.8
+Remove cancelled invoices,1013932,19104,95.0
+Remove non-product codes,1009141,4791,94.5
+Remove quantity <= 0 or price <= 0,1003213,5928,94.0
+Remove missing descriptions,1003213,0,94.0
+Remove extreme outliers (99.99th percentile),1003026,187,94.0
